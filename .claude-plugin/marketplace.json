@@ -1,0 +1,22 @@
+{
+  "name": "claude-phishing-analyzer",
+  "owner": {
+    "name": "Ahmad Altarawneh",
+    "url": "https://github.com/Ahmad-Tarawneh"
+  },
+  "metadata": {
+    "description": "Claude skill for offline phishing email triage: SPF/DKIM/DMARC, look-alike domains, link and attachment tricks, callback scams and pressure language in 8 languages incl. Arabic, with UAE/GCC brands",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "phishing-email-analyzer",
+      "description": "Claude skill for offline phishing email triage: SPF/DKIM/DMARC, look-alike domains, link and attachment tricks, callback scams and pressure language in 8 languages incl. Arabic, with UAE/GCC brands",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/phishing-email-analyzer"
+      ]
+    }
+  ]
+}
